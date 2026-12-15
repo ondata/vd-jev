@@ -2,6 +2,7 @@
 
 ## 2026-12-15
 
+- Release v0.1.1: tested with VisiData 3.5.1, README requirements "3.4 or 3.5"; plugin code unchanged. https://github.com/ondata/vd-jev/releases/tag/v0.1.1
 - VisiData 3.5.1 on PyPI: `uv.lock` upgraded from 3.4, goldens `demo-choice` and `demo-score` updated to the JSON form of the `_p` column (#2944); only that column changed, suite 75 passed. Closes https://github.com/ondata/vd-jev/issues/1
 
 ## 2026-10-28

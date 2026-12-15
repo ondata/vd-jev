@@ -41,7 +41,7 @@ Cell text is sent to OpenRouter and TypeSafe (USA).
 '''
 
 __author__ = 'Andrea Borruso <aborruso@gmail.com>'
-__version__ = '0.1.0'
+__version__ = '0.1.1'
 
 import concurrent.futures
 import json
